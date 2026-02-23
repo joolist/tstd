@@ -1,0 +1,9 @@
+venv*/
+.vscode/
+yjd_uitl/yjd_util/__pycache__/
+__pycache__/
+.env
+graph*.html
+graph.html
+*.xlsx
+
